@@ -1,7 +1,9 @@
 # Genetic Algorithm — Neural Network Optimization
 
 **Classification de chiffres manuscrits et optimisation d'un MLP**
-Projet universitaire — Université du Québec à Trois-Rivières (UQTR).
+Arnold Ulrich Kamgaing Koudjou — Université du Québec à Trois-Rivières (UQTR).
+
+Implémentation réalisée par Arnold à partir du squelette pédagogique fourni par l’enseignant.
 
 Python · NumPy · Scikit-learn · Matplotlib · Jupyter
 
@@ -39,9 +41,17 @@ flowchart LR
 | Maximum d'itérations | 1 000 |
 | Taux d'apprentissage initial | 0,001 |
 
+## Exécuter le notebook
+
+- Cloner ce dépôt et installer les dépendances : `python -m pip install -r requirements.txt`.
+- Lancer `jupyter notebook genetic_mlp.ipynb`, puis exécuter les cellules dans l’ordre.
+- [Consulter le notebook et ses sorties enregistrées](genetic_mlp.ipynb).
+
+Vérification : la syntaxe Python a été contrôlée et une exécution réduite (10 chromosomes, 1 génération, entraînement limité) a réussi. Le score historique de 97,78 % n’a pas été recalculé lors de cette vérification.
+
 ## Limites et améliorations
 
-Le score de 97,78 % est une mesure utilisée pendant la sélection des hyperparamètres. Ce n'est pas une évaluation finale indépendante. Un protocole avec validation croisée et un test final séparé serait préférable. Certaines configurations ont déclenché des avertissements de convergence. La graine du découpage et du MLP est fixée, mais la recherche génétique aléatoire peut produire des résultats différents.
+Le score de 97,78 % est une mesure utilisée pendant la sélection des hyperparamètres. Ce n'est pas une évaluation finale indépendante. Un protocole avec validation croisée et un test final séparé serait préférable. Certaines configurations ont déclenché des avertissements de convergence. La graine du découpage et du MLP est fixée, mais la recherche génétique aléatoire peut produire des résultats différents. L'implémentation de la sélection est adaptée à la population d'origine de 10 chromosomes : conserver cette taille ou généraliser la sélection avant de la modifier.
 
 Les chiffres sont issus des résultats enregistrés du notebook universitaire.
 
